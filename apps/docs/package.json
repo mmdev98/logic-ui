@@ -24,7 +24,7 @@
     "cn": "^0.4.0",
     "geist": "^1.10.0",
     "github-slugger": "^2.0.0",
-    "match-sorter": "^8.3.0",
+    "match-sorter": "^8.3.3",
     "motion": "13.4.5",
     "next": "16.4.2",
     "react": "^19.3.0",

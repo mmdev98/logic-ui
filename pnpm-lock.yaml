@@ -227,8 +227,8 @@ importers:
         specifier: ^2.0.0
         version: 2.0.0
       match-sorter:
-        specifier: ^8.3.0
-        version: 8.3.0
+        specifier: ^8.3.3
+        version: 8.3.3
       motion:
         specifier: 13.4.5
         version: 13.4.5(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -2291,8 +2291,8 @@ packages:
   markdown-table@3.0.4:
     resolution: {integrity: sha512-wiYz4+JrLyb/DqW2hkFJxP7Vd7JuTDm77fvbM8VfEQdmSMqcImWeeRbHwZjBjIFki/VaMK2BhFi7oUUZeM5bqw==}
 
-  match-sorter@8.3.0:
-    resolution: {integrity: sha512-8Py1GbZi5zsclYSFcPAH4H5xfTbeD0bOREA7qP/t8bW4MbOSlPl8sbqHOedEV7O+Bxyvxm6xs/v6BXJGe+JDNA==}
+  match-sorter@8.3.3:
+    resolution: {integrity: sha512-WyGlAcxgXQQq6fOSWQ+ynMUj+nnAMLa5wowNhNcv3761pzccMW9j3xAmlN781eXfPaWXqhzDjXmk5dEYS2dzBA==}
 
   mdast-util-find-and-replace@3.0.3:
     resolution: {integrity: sha512-xPgpDNl0/OXHsI7TlaIs22lWnH3KlpvZdXG1ET/m/YT2Hhdkx8lJV4kLphE6l9simyM4KPDFBwas08BgEob6Jw==}
@@ -4970,7 +4970,7 @@ snapshots:
 
   markdown-table@3.0.4: {}
 
-  match-sorter@8.3.0:
+  match-sorter@8.3.3:
     dependencies:
       '@babel/runtime': 7.29.7
       remove-accents: 0.5.0
