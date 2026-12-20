@@ -116,6 +116,10 @@
       "types": "./build/lightbox/index.d.ts",
       "default": "./build/lightbox/index.js"
     },
+    "./listbox": {
+      "types": "./build/listbox/index.d.ts",
+      "default": "./build/listbox/index.js"
+    },
     "./menu": {
       "types": "./build/menu/index.d.ts",
       "default": "./build/menu/index.js"
@@ -143,6 +147,10 @@
     "./otp-field": {
       "types": "./build/otp-field/index.d.ts",
       "default": "./build/otp-field/index.js"
+    },
+    "./password-field": {
+      "types": "./build/password-field/index.d.ts",
+      "default": "./build/password-field/index.js"
     },
     "./popover": {
       "types": "./build/popover/index.d.ts",
@@ -235,8 +243,8 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@base-ui/react": "1.9.0",
-    "@base-ui/utils": "0.5.0"
+    "@base-ui/react": "1.10.0",
+    "@base-ui/utils": "0.6.0"
   },
   "peerDependencies": {
     "@types/react": "^19",
