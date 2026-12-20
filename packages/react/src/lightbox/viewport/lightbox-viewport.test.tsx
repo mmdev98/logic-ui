@@ -398,7 +398,7 @@ describe("Lightbox.Viewport", () => {
 
     // The item it left is drawn next to the new one, in the neighbour's slot,
     // and the track starts one item away from the new one.
-    const slot = `${3 * ITEM_WIDTH}px 0px`;
+    const slot = `${3 * ITEM_WIDTH}px`;
     expect(screen.getByTestId("slide-a")).toBe(first);
     expect(first.style.translate).toBe(slot);
     expect(screen.queryByTestId("slide-d")).toBeNull();
@@ -493,9 +493,7 @@ describe("Lightbox.Viewport", () => {
       );
       expect(getTrack().style.transform).toBe(draggedTransform);
       const reached = screen.getByTestId(`slide-${items[start + step]!.id}`);
-      expect(reached.style.translate).toBe(
-        `${(start + step) * ITEM_WIDTH}px 0px`,
-      );
+      expect(reached.style.translate).toBe(`${(start + step) * ITEM_WIDTH}px`);
       await wait(500);
       expect(getTrack().style.transform).toBe(
         `translate3d(${-(start + step) * ITEM_WIDTH}px, 0px, 0px)`,
@@ -524,10 +522,10 @@ describe("Lightbox.Viewport", () => {
       firePointer("pointerMove", viewport, 300 - 1.6 * ITEM_WIDTH, 150);
     });
     expect(screen.getByTestId("slide-b").style.translate).toBe(
-      `${ITEM_WIDTH}px 0px`,
+      `${ITEM_WIDTH}px`,
     );
     expect(screen.getByTestId("slide-c").style.translate).toBe(
-      `${2 * ITEM_WIDTH}px 0px`,
+      `${2 * ITEM_WIDTH}px`,
     );
     expect(screen.getByTestId("slide-d")).toBeTruthy();
     expect(screen.queryByTestId("slide-f")).toBeNull();
@@ -634,8 +632,8 @@ describe("Lightbox.Viewport", () => {
         changeDetails("swipe"),
       );
       expect(getTrack().style.transform).toBe("translate3d(-640px, 0px, 0px)");
-      expect(screen.getByTestId("slide-b").style.translate).toBe("400px 0px");
-      expect(screen.getByTestId("slide-c").style.translate).toBe("800px 0px");
+      expect(screen.getByTestId("slide-b").style.translate).toBe("400px");
+      expect(screen.getByTestId("slide-c").style.translate).toBe("800px");
       await wait(500);
       expect(screen.getByTestId("counter").textContent).toBe("1 / 3");
       expect(getTrack().style.transform).toBe("translate3d(0px, 0px, 0px)");
@@ -733,10 +731,10 @@ describe("Lightbox.Viewport", () => {
         firePointer("pointerMove", viewport, 200 - 1.6 * stride * sign, 150);
       });
       expect(screen.getByTestId("slide-b").style.translate).toBe(
-        `${stride * sign}px 0px`,
+        `${stride * sign}px`,
       );
       expect(screen.getByTestId("slide-c").style.translate).toBe(
-        `${2 * stride * sign}px 0px`,
+        `${2 * stride * sign}px`,
       );
       await wait(150);
       await act(async () => {
