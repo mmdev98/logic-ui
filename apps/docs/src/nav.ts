@@ -180,6 +180,10 @@ export const sections: DocSection[] = [
       },
       { title: "Form", href: "https://base-ui.com/react/components/form" },
       { title: "Input", href: "https://base-ui.com/react/components/input" },
+      {
+        title: "Listbox",
+        href: "https://base-ui.com/react/components/listbox",
+      },
       { title: "Menu", href: "https://base-ui.com/react/components/menu" },
       {
         title: "Menubar",
@@ -197,6 +201,10 @@ export const sections: DocSection[] = [
       {
         title: "OTP Field",
         href: "https://base-ui.com/react/components/otp-field",
+      },
+      {
+        title: "Password Field",
+        href: "https://base-ui.com/react/components/password-field",
       },
       {
         title: "Popover",
