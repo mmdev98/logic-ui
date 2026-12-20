@@ -21,7 +21,7 @@
     "@next/mdx": "^16.5.3",
     "@tanstack/react-form": "^1.33.6",
     "@tanstack/react-virtual": "^3.15.4",
-    "cn": "^0.4.0",
+    "cn": "^0.5.2",
     "geist": "^1.10.0",
     "github-slugger": "^2.0.0",
     "match-sorter": "^8.3.3",
