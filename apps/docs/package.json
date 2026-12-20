@@ -42,7 +42,7 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4.2.4",
     "@types/mdx": "^2.0.14",
-    "@types/node": "^24.19.1",
+    "@types/node": "^24.19.5",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "serve": "^14.2.8",
